@@ -1,0 +1,20 @@
+{
+  "name": "PyPDF3",
+  "package": "pypdf3",
+  "version": "1.0.0",
+  "title": "مكتبة PyPDF3 للغة APL",
+  "description": "مكتبة PyPDF3 للغة APL. كلمات عربية للغة APL تلف حزمة PyPDF3.",
+  "entry": "PyPDF3_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pypdf3"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "PyPDF3"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-PyPDF3"
+}
